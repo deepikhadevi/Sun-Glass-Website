@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Horizontal Navbar</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#ffffff;
+padding:20px 60px;
+border-bottom:1px solid #ddd;
+}
+
+/* Logo */
+.logo{
+font-size:22px;
+font-weight:bold;
+}
+
+/* Menu */
+.menu{
+list-style:none;
+display:flex;
+}
+
+.menu li{
+margin-left:30px;
+}
+
+.menu a{
+text-decoration:none;
+color:#333;
+font-size:16px;
+transition:0.3s;
+}
+
+.menu a:hover{
+color:#ff4d4d;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<div class="logo">
+MyStore
+</div>
+
+<ul class="menu">
+<li><a href="#">Home</a></li>
+<li><a href="#">Shop</a></li>
+<li><a href="#">Collections</a></li>
+<li><a href="#">About</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+
+</nav>
+
+</body>
+</html>
